@@ -1,0 +1,1 @@
+/home/marslab/pegasus_ws/devel/.private/pug_control/share/roseus/ros/pug_control/manifest.l

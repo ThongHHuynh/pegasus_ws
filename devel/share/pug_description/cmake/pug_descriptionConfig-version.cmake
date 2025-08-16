@@ -1,0 +1,1 @@
+/home/marslab/pegasus_ws/devel/.private/pug_description/share/pug_description/cmake/pug_descriptionConfig-version.cmake

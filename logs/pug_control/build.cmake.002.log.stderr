@@ -1,0 +1,14 @@
+[31m[1mCMake Error[0m at /home/marslab/pegasus_ws/build/pug_control/cmake/pug_control-genmsg.cmake:3 (message):
+  Could not find messages which
+  '/home/marslab/pegasus_ws/src/pug_control/msg/JointSpace.msg' depends on.
+  Did you forget to specify generate_messages(DEPENDENCIES ...)?
+
+  Cannot locate message [Angle]: unknown package [dingo_control] on search
+  path [{{'pug_control': ['/home/marslab/pegasus_ws/src/pug_control/msg'],
+  'std_msgs': ['/opt/ros/noetic/share/std_msgs/cmake/../msg'],
+  'geometry_msgs': ['/opt/ros/noetic/share/geometry_msgs/cmake/../msg']}}]
+[36mCall Stack (most recent call first):[0m
+  /opt/ros/noetic/share/genmsg/cmake/genmsg-extras.cmake:307 (include)
+  CMakeLists.txt:103 (generate_messages)
+
+

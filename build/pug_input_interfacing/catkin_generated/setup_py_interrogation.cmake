@@ -1,0 +1,7 @@
+set(pug_input_interfacing_SETUP_PY_SETUP_MODULE "distutils.core")
+set(pug_input_interfacing_SETUP_PY_VERSION "0.0.0")
+set(pug_input_interfacing_SETUP_PY_SCRIPTS "")
+set(pug_input_interfacing_SETUP_PY_PACKAGES "pug_input_interfacing")
+set(pug_input_interfacing_SETUP_PY_PACKAGE_DIRS "src/pug_input_interfacing")
+set(pug_input_interfacing_SETUP_PY_MODULES "")
+set(pug_input_interfacing_SETUP_PY_MODULE_DIRS "")

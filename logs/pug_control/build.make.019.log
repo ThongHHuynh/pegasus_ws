@@ -1,0 +1,19 @@
+[  0%] Built target std_msgs_generate_messages_nodejs
+[  0%] Built target geometry_msgs_generate_messages_nodejs
+[  0%] Built target std_msgs_generate_messages_cpp
+[  0%] Built target std_msgs_generate_messages_lisp
+[  0%] Built target geometry_msgs_generate_messages_eus
+[  0%] Built target geometry_msgs_generate_messages_lisp
+[  0%] Built target std_msgs_generate_messages_py
+[  0%] Built target geometry_msgs_generate_messages_py
+[  0%] Built target geometry_msgs_generate_messages_cpp
+[  0%] Built target std_msgs_generate_messages_eus
+[  0%] Built target _pug_control_generate_messages_check_deps_Angle
+[  0%] Built target _pug_control_generate_messages_check_deps_JointSpace
+[  0%] Built target _pug_control_generate_messages_check_deps_TaskSpace
+[ 17%] Built target pug_control_generate_messages_nodejs
+[ 47%] Built target pug_control_generate_messages_py
+[ 58%] Built target pug_control_generate_messages_lisp
+[ 76%] Built target pug_control_generate_messages_cpp
+[100%] Built target pug_control_generate_messages_eus
+[100%] Built target pug_control_generate_messages

@@ -1,0 +1,6 @@
+pug_ultilities
+/home/marslab/pegasus_ws/devel/.private/pug_ultilities/share/pug_ultilities/cmake/pug_ultilitiesConfig.cmake /home/marslab/pegasus_ws/devel/share/pug_ultilities/cmake/pug_ultilitiesConfig.cmake
+/home/marslab/pegasus_ws/devel/.private/pug_ultilities/share/pug_ultilities/cmake/pug_ultilitiesConfig-version.cmake /home/marslab/pegasus_ws/devel/share/pug_ultilities/cmake/pug_ultilitiesConfig-version.cmake
+/home/marslab/pegasus_ws/devel/.private/pug_ultilities/lib/python3/dist-packages/pug_ultilities/__init__.py /home/marslab/pegasus_ws/devel/lib/python3/dist-packages/pug_ultilities/__init__.py
+/home/marslab/pegasus_ws/devel/.private/pug_ultilities/lib/python3/dist-packages/pug_utilities/__init__.py /home/marslab/pegasus_ws/devel/lib/python3/dist-packages/pug_utilities/__init__.py
+/home/marslab/pegasus_ws/devel/.private/pug_ultilities/lib/pkgconfig/pug_ultilities.pc /home/marslab/pegasus_ws/devel/lib/pkgconfig/pug_ultilities.pc

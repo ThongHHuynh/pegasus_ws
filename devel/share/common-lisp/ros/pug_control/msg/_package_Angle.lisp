@@ -1,0 +1,1 @@
+/home/marslab/pegasus_ws/devel/.private/pug_control/share/common-lisp/ros/pug_control/msg/_package_Angle.lisp

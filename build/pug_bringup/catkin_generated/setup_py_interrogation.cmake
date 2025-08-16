@@ -1,0 +1,7 @@
+set(pug_bringup_SETUP_PY_SETUP_MODULE "distutils.core")
+set(pug_bringup_SETUP_PY_VERSION "0.0.0")
+set(pug_bringup_SETUP_PY_SCRIPTS "")
+set(pug_bringup_SETUP_PY_PACKAGES "pug_bringup")
+set(pug_bringup_SETUP_PY_PACKAGE_DIRS "src/pug_bringup")
+set(pug_bringup_SETUP_PY_MODULES "")
+set(pug_bringup_SETUP_PY_MODULE_DIRS "")

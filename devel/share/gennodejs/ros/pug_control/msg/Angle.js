@@ -1,0 +1,1 @@
+/home/marslab/pegasus_ws/devel/.private/pug_control/share/gennodejs/ros/pug_control/msg/Angle.js

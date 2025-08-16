@@ -1,0 +1,8 @@
+prefix=/home/marslab/pegasus_ws/install
+
+Name: pug_input_interfacing
+Description: Description of pug_input_interfacing
+Version: 0.0.0
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: 

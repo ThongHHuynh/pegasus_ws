@@ -1,0 +1,5 @@
+pug_description
+/home/marslab/pegasus_ws/devel/.private/pug_description/share/pug_description/cmake/pug_descriptionConfig.cmake /home/marslab/pegasus_ws/devel/share/pug_description/cmake/pug_descriptionConfig.cmake
+/home/marslab/pegasus_ws/devel/.private/pug_description/share/pug_description/cmake/pug_descriptionConfig-version.cmake /home/marslab/pegasus_ws/devel/share/pug_description/cmake/pug_descriptionConfig-version.cmake
+/home/marslab/pegasus_ws/devel/.private/pug_description/lib/python3/dist-packages/pug_description/__init__.py /home/marslab/pegasus_ws/devel/lib/python3/dist-packages/pug_description/__init__.py
+/home/marslab/pegasus_ws/devel/.private/pug_description/lib/pkgconfig/pug_description.pc /home/marslab/pegasus_ws/devel/lib/pkgconfig/pug_description.pc

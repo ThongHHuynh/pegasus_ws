@@ -1,0 +1,5 @@
+_workspace_packages=( ${(Q)"${(z)$(<<\EO:_workspace_packages
+'pug_bringup' 'pug_control' 'pug_description' 'pug_input_interfacing' 'pug_ultilities'
+EO:_workspace_packages
+)}"} )
+_workspace_cache_file_path='/home/marslab/pegasus_ws/.catkin_tools/cache'

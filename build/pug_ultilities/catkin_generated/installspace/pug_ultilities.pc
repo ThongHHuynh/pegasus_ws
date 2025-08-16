@@ -1,0 +1,8 @@
+prefix=/home/marslab/pegasus_ws/install
+
+Name: pug_ultilities
+Description: Description of pug_ultilities
+Version: 0.0.0
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: 

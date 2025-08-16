@@ -1,0 +1,1 @@
+/home/marslab/pegasus_ws/devel/.private/pug_input_interfacing/share/pug_input_interfacing/cmake/pug_input_interfacingConfig.cmake

@@ -1,0 +1,1 @@
+/home/marslab/pegasus_ws/devel/.private/pug_control/lib/pkgconfig/pug_control.pc

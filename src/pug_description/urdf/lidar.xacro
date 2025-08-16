@@ -1,0 +1,81 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro">
+  <xacro:macro name="lidar_sensor" params="parent_link lidar_xyz lidar_rpy">
+    <link
+      name="lidar_link">
+      <inertial>
+        <origin
+          xyz="8.9234175604247E-15 7.35822586034676E-05 -0.0190798857039478"
+          rpy="0 0 0" />
+        <mass
+          value="0.0420835165583885" />
+        <inertia
+          ixx="8.44009115204719E-06"
+          ixy="-4.57987558339917E-18"
+          ixz="-2.72353060584537E-18"
+          iyy="8.5166554525854E-06"
+          iyz="3.92887379946602E-08"
+          izz="8.4281775503443E-06" />
+      </inertial>
+      <visual>
+        <origin
+          xyz="0 0 0"
+          rpy="0 0 0" />
+        <geometry>
+          <mesh
+            filename="package://pug_description/meshes/lidy_Link.STL" />
+        </geometry>
+        <material
+          name="red">
+        </material>
+      </visual>
+      <collision>
+        <origin
+          xyz="0 0 0"
+          rpy="0 0 0" />
+        <geometry>
+          <mesh
+            filename="package://pug_description/meshes/lidy_Link.STL" />
+        </geometry>
+      </collision>
+    </link>
+    <gazebo reference="lidar_link">
+      <material>Gazebo/Red</material>
+      <sensor name="head_hokuyo_sensor" type="ray">
+        <pose> 0 0 0 0 0 0 </pose>
+        <visualize>true</visualize>
+        <update_rate>30</update_rate>
+        <ray>
+          <scan>
+            <horizontal>
+              <samples>360</samples>
+              <min_angle>-3.14</min_angle>
+              <max_angle>3.14</max_angle>
+            </horizontal>
+          </scan>
+          <range>
+            <min>0.3</min>
+            <max>12</max>
+          </range>
+        </ray>
+        <plugin name="gazebo_ros_head_hokuyo_controller" filename="libgazebo_ros_laser.so">
+          <topicName>/scan</topicName>
+          <frameName>lidar_link</frameName>
+        </plugin>
+      </sensor>
+    </gazebo>
+    <joint
+      name="lidy"
+      type="fixed">
+      <origin
+        xyz="${lidar_xyz}"
+        rpy="${lidar_rpy}" />
+      <parent
+        link="${parent_link}" />
+      <child
+        link="lidar_link" />
+      <axis
+        xyz="0 0 0" />
+    </joint>
+  </xacro:macro>
+</robot>

@@ -1,0 +1,8 @@
+prefix=/home/marslab/pegasus_ws/devel/.private/pug_control
+
+Name: pug_control
+Description: Description of pug_control
+Version: 0.0.0
+Cflags: -I/home/marslab/pegasus_ws/devel/.private/pug_control/include
+Libs: -L${prefix}/lib 
+Requires: rospy message_runtime

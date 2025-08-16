@@ -1,0 +1,66 @@
+pug:
+  # Position Controllers ---------------------------------------
+  joint_state_controller:
+    type: joint_state_controller/JointStateController
+    publish_rate: 100
+
+  # Position Controllers ---------------------------------------
+  FL_hip:
+    type: effort_controllers/JointPositionController
+    joint: FL_hip
+    pid: {p: 3.0, i: 0, d: 0, i_clamp_min: -1000, i_clamp_max: 1000}
+
+  FL_thigh:
+    type: effort_controllers/JointPositionController
+    joint: FL_thigh
+    pid: {p: 3.0, i: 0, d: 0, i_clamp_min: -1000, i_clamp_max: 1000}
+
+  FL_calf:
+    type: effort_controllers/JointPositionController
+    joint: FL_calf
+    pid: {p: 3.0, i: 0, d: 0, i_clamp_min: -1000, i_clamp_max: 1000}
+
+  FR_hip:
+    type: effort_controllers/JointPositionController
+    joint: FR_hip
+    pid: {p: 3.0, i: 0, d: 0, i_clamp_min: -1000, i_clamp_max: 1000}
+
+  FR_thigh:
+    type: effort_controllers/JointPositionController
+    joint: FR_thigh
+    pid: {p: 3.0, i: 0, d: 0, i_clamp_min: -1000, i_clamp_max: 1000}
+
+  FR_calf:
+    type: effort_controllers/JointPositionController
+    joint: FR_calf
+    pid: {p: 3.0, i: 0, d: 0, i_clamp_min: -1000, i_clamp_max: 1000}
+
+  RR_hip:
+    type: effort_controllers/JointPositionController
+    joint: RR_hip
+    pid: {p: 3.0, i: 0, d: 0, i_clamp_min: -1000, i_clamp_max: 1000}
+
+  RR_thigh:
+    type: effort_controllers/JointPositionController
+    joint: RR_thigh
+    pid: {p: 3.0, i: 0, d: 0, i_clamp_min: -1000, i_clamp_max: 1000}
+
+  RR_calf:
+    type: effort_controllers/JointPositionController
+    joint: RR_calf
+    pid: {p: 3.0, i: 0, d: 0, i_clamp_min: -1000, i_clamp_max: 1000}
+
+  RL_hip:
+    type: effort_controllers/JointPositionController
+    joint: RL_hip
+    pid: {p: 3.0, i: 0, d: 0, i_clamp_min: -1000, i_clamp_max: 1000}
+
+  RL_thigh:
+    type: effort_controllers/JointPositionController
+    joint: RL_thigh
+    pid: {p: 3.0, i: 0, d: 0, i_clamp_min: -1000, i_clamp_max: 1000}
+
+  RL_calf:
+    type: effort_controllers/JointPositionController
+    joint: RL_calf
+    pid: {p: 3.0, i: 0, d: 0, i_clamp_min: -1000, i_clamp_max: 1000}
